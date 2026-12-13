@@ -1,0 +1,8 @@
+{
+  "description": "A daily cash ledger app for Eastern Bank PLC agent banking work: opening and closing balance, grand balance reconciliation, cash register with taka note counting, a Bengali voice agent, and PDF export of the day's accounts. A calculator for daily money accounting.",
+  "entry": "client/dist/index.html",
+  "name": "Agent Banking Hisab",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "agent-banking-hisab"
+}

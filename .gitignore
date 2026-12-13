@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+local.db
+local.db-journal
+local.db-wal
+local.db-shm
+*.log
+.DS_Store
